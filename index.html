@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Purr-fect Wife Vaishnavi ❤️</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ffd6e7, #c1f0ff);
+            color: #5a3d5c;
+            min-height: 100vh;
+            overflow-x: hidden;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            animation: fadeIn 2s ease;
+        }
+        
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            color: #ff6b9d;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #7a5b7c;
+            margin-bottom: 20px;
+        }
+        
+        .heart {
+            color: #ff6b9d;
+            animation: heartbeat 1.5s infinite;
+        }
+        
+        .proposal-card {
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+            position: relative;
+            overflow: hidden;
+            animation: slideUp 1.5s ease;
+        }
+        
+        .proposal-text {
+            font-size: 1.8rem;
+            line-height: 1.6;
+            text-align: center;
+            margin-bottom: 30px;
+            font-family: 'Dancing Script', cursive;
+            color: #5a3d5c;
+        }
+        
+        .names {
+            font-size: 2.5rem;
+            color: #ff6b9d;
+            font-weight: 700;
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        .cat-emoji {
+            font-size: 2.5rem;
+            display: inline-block;
+            animation: bounce 2s infinite;
+        }
+        
+        .cats-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+        
+        .cat {
+            width: 180px;
+            text-align: center;
+            margin: 15px;
+            animation: float 3s infinite ease-in-out;
+        }
+        
+        .cat-img {
+            font-size: 5rem;
+            margin-bottom: 10px;
+        }
+        
+        .cat-name {
+            font-weight: 600;
+            color: #7a5b7c;
+            background-color: rgba(255, 255, 255, 0.7);
+            padding: 5px 10px;
+            border-radius: 10px;
+        }
+        
+        .interactive-section {
+            text-align: center;
+            margin: 40px 0;
+        }
+        
+        .question {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: #5a3d5c;
+        }
+        
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .btn {
+            padding: 15px 40px;
+            font-size: 1.5rem;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .yes-btn {
+            background-color: #ff6b9d;
+            color: white;
+        }
+        
+        .no-btn {
+            background-color: #4ecdc4;
+            color: white;
+            position: relative;
+        }
+        
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .message {
+            font-size: 1.5rem;
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 15px;
+            display: none;
+            animation: fadeIn 1s ease;
+        }
+        
+        .emoji-rain {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+        
+        .emoji {
+            position: absolute;
+            font-size: 2rem;
+            opacity: 0.7;
+            animation: fall linear infinite;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            font-size: 1rem;
+            color: #7a5b7c;
+        }
+        
+        /* NEW STYLES FOR ADDED SECTIONS */
+        
+        /* Virtual Gifts Section */
+        .gifts-section {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 30px;
+            padding: 40px;
+            margin: 60px 0;
+            box-shadow: 0 15px 35px rgba(255, 107, 157, 0.2);
+            position: relative;
+            overflow: hidden;
+            animation: slideUp 1.8s ease;
+        }
+        
+        .section-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.8rem;
+            color: #ff6b9d;
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: '🎁 🐱 💝';
+            position: absolute;
+            bottom: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 1.8rem;
+        }
+        
+        .gifts-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 40px;
+        }
+        
+        .gift {
+            width: 180px;
+            text-align: center;
+            padding: 20px 15px;
+            background: linear-gradient(135deg, #ffd9eb, #ffe6f2);
+            border-radius: 20px;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.5s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .gift:hover {
+            transform: translateY(-10px) rotate(5deg);
+            box-shadow: 0 15px 25px rgba(255, 107, 157, 0.3);
+        }
+        
+        .gift-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            display: block;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .gift-name {
+            font-family: 'Comic Neue', cursive;
+            font-size: 1.3rem;
+            color: #ff3385;
+            margin-bottom: 10px;
+        }
+        
+        .gift-desc {
+            color: #7a5b7c;
+            font-size: 0.9rem;
+        }
+        
+        /* Promises Section */
+        .promises-section {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 30px;
+            padding: 40px;
+            margin: 60px 0;
+            box-shadow: 0 15px 35px rgba(102, 204, 255, 0.2);
+            animation: slideUp 2s ease;
+        }
+        
+        .promise {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+            padding: 20px;
+            background: linear-gradient(135deg, #e6f7ff, #f0f8ff);
+            border-radius: 20px;
+            transition: all 0.4s ease;
+        }
+        
+        .promise:hover {
+            transform: translateX(15px);
+            background: linear-gradient(135deg, #d9f2ff, #e6f7ff);
+            box-shadow: 0 10px 20px rgba(102, 204, 255, 0.3);
+        }
+        
+        .promise-number {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.8rem;
+            color: #66ccff;
+            min-width: 80px;
+            text-align: center;
+        }
+        
+        .promise-content {
+            flex: 1;
+        }
+        
+        .promise-title {
+            font-family: 'Comic Neue', cursive;
+            font-size: 1.5rem;
+            color: #3399ff;
+            margin-bottom: 8px;
+        }
+        
+        .promise-text {
+            font-size: 1.1rem;
+            color: #5a3d5c;
+            line-height: 1.5;
+        }
+        
+        /* Love Letter Section */
+        .love-letter {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 40px;
+            margin: 60px 0;
+            box-shadow: 0 20px 40px rgba(255, 107, 157, 0.3);
+            position: relative;
+            overflow: hidden;
+            animation: slideUp 2.2s ease;
+        }
+        
+        .love-letter:before {
+            content: "❤️";
+            position: absolute;
+            top: -30px;
+            left: -30px;
+            font-size: 12rem;
+            opacity: 0.1;
+            z-index: 0;
+        }
+        
+        .letter-content {
+            position: relative;
+            z-index: 1;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8rem;
+            color: #5a3d5c;
+            line-height: 1.7;
+            text-align: center;
+        }
+        
+        .signature {
+            text-align: right;
+            margin-top: 40px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            color: #ff6b9d;
+        }
+        
+        /* Celebration Effects */
+        .celebration {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1000;
+            display: none;
+        }
+        
+        .firework {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            box-shadow: 0 0 20px #ff66b2;
+            animation: explode 1s forwards;
+        }
+        
+        .confetti {
+            position: absolute;
+            width: 15px;
+            height: 15px;
+            opacity: 0.9;
+            animation: fall linear forwards;
+        }
+        
+        /* Floating cats */
+        .floating-cat {
+            position: fixed;
+            z-index: -1;
+            font-size: 4rem;
+            opacity: 0.5;
+            animation: floatAround 20s linear infinite;
+        }
+        
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes slideUp {
+            from { 
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to { 
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        @keyframes fall {
+            to { transform: translateY(100vh); }
+        }
+        
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-10px); }
+            75% { transform: translateX(10px); }
+        }
+        
+        @keyframes floatAround {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            25% { transform: translate(100px, 100px) rotate(90deg); }
+            50% { transform: translate(50px, 200px) rotate(180deg); }
+            75% { transform: translate(-50px, 100px) rotate(270deg); }
+            100% { transform: translate(0, 0) rotate(360deg); }
+        }
+        
+        @keyframes explode {
+            0% { transform: scale(1); opacity: 1; }
+            100% { transform: scale(20); opacity: 0; }
+        }
+        
+        @keyframes bounceIn {
+            0% { transform: scale(0.3); opacity: 0; }
+            50% { transform: scale(1.05); }
+            70% { transform: scale(0.9); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        
+        /* Responsive design */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .proposal-text {
+                font-size: 1.5rem;
+            }
+            
+            .names {
+                font-size: 2rem;
+            }
+            
+            .cat {
+                width: 120px;
+            }
+            
+            .cat-img {
+                font-size: 3.5rem;
+            }
+            
+            .buttons {
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+            }
+            
+            .btn {
+                width: 80%;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+            
+            .gifts-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .gift {
+                width: 90%;
+            }
+            
+            .promise {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .promise-number {
+                min-width: auto;
+                margin-bottom: 10px;
+            }
+            
+            .letter-content {
+                font-size: 1.5rem;
+            }
+            
+            .signature {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="emoji-rain" id="emojiRain"></div>
+    
+    <!-- Floating cats in background -->
+    <div class="floating-cat" style="top:10%; left:5%; animation-delay:0s;">😻</div>
+    <div class="floating-cat" style="top:20%; right:8%; animation-delay:2s;">🐱</div>
+    <div class="floating-cat" style="top:60%; left:10%; animation-delay:4s;">🐈</div>
+    <div class="floating-cat" style="top:80%; right:15%; animation-delay:6s;">😽</div>
+    
+    <!-- Celebration effects (hidden initially) -->
+    <div class="celebration" id="celebration"></div>
+    
+    <div class="container">
+        <header>
+            <h1>Happy Propose Day, My Love! <span class="heart">❤️</span></h1>
+            <p class="subtitle">A special day to remind you how much you mean to me</p>
+            <div class="cat-emoji">😻 🐱 🐈 💖</div>
+        </header>
+        
+        <div class="proposal-card">
+            <p class="proposal-text">
+                My dearest Vaishnavi, every day with you feels like a beautiful dream. 
+                You've filled my life with so much love, joy, and purr-fect moments. 
+                Today, on Propose Day, I want to ask you again...
+            </p>
+            
+            <div class="names">
+                Anish <span class="heart">❤️</span> Vaishnavi
+            </div>
+            
+            <p class="proposal-text">
+                Will you continue this beautiful journey with me forever? 
+                You are my everything, my sunshine, and my favorite person in the whole world.
+            </p>
+        </div>
+        
+        <div class="cats-container">
+            <div class="cat" style="animation-delay: 0s;">
+                <div class="cat-img">😻</div>
+                <div class="cat-name">MY EYES: when i see you</div>
+            </div>
+            <div class="cat" style="animation-delay: 0.5s;">
+                <div class="cat-img">🐱</div>
+                <div class="cat-name">MY MOOD: when you are happy</div>
+            </div>
+            <div class="cat" style="animation-delay: 1s;">
+                <div class="cat-img">🐈</div>
+                <div class="cat-name">US: cute and walking together</div>
+            </div>
+            <div class="cat" style="animation-delay: 1.5s;">
+                <div class="cat-img">🐾</div>
+                <div class="cat-name">OUR PAW LOVE PRINTS</div>
+            </div>
+        </div>
+        
+        <!-- Virtual Gifts Section -->
+        <div class="gifts-section">
+            <h2 class="section-title">Virtual Gifts For My Queen</h2>
+            <div class="gifts-container">
+                <div class="gift">
+                    <span class="gift-icon">💐</span>
+                    <div class="gift-name">Infinite Flowers</div>
+                    <div class="gift-desc">A fresh bouquet every day in my heart</div>
+                </div>
+                
+                <div class="gift">
+                    <span class="gift-icon">🍫</span>
+                    <div class="gift-name">Sweetest Chocolates</div>
+                    <div class="gift-desc">Your lips is sweeter than any chocolate</div>
+                </div>
+                
+                <div class="gift">
+                    <span class="gift-icon">💎</span>
+                    <div class="gift-name">Diamond Love</div>
+                    <div class="gift-desc">Our bond is stronger than diamonds</div>
+                </div>
+                
+                <div class="gift">
+                    <span class="gift-icon">🎶</span>
+                    <div class="gift-name">Love Songs</div>
+                    <div class="gift-desc">Every love and romantic song reminds me of you</div>
+                </div>
+                
+                <div class="gift">
+                    <span class="gift-icon">🌙</span>
+                    <div class="gift-name">Moon & Stars</div>
+                    <div class="gift-desc">I'd give you the universe if I could</div>
+                </div>
+                
+                <div class="gift">
+                    <span class="gift-icon">🏖️</span>
+                    <div class="gift-name">Dream Vacations</div>
+                    <div class="gift-desc">Everywhere is paradise with you</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Promises Section -->
+        <div class="promises-section">
+            <h2 class="section-title">My Forever Promises To You</h2>
+            
+            <div class="promise">
+                <div class="promise-number">01</div>
+                <div class="promise-content">
+                    <div class="promise-title">Always Choose You</div>
+                    <div class="promise-text">Every single day, I will choose you, cherish you, and put you first - today, tomorrow, and forever.</div>
+                </div>
+            </div>
+            
+            <div class="promise">
+                <div class="promise-number">02</div>
+                <div class="promise-content">
+                    <div class="promise-title">Top Priority</div>
+                    <div class="promise-text">You are my one and only priority nothing even comes in competition with you.</div>
+                </div>
+            </div>
+            
+            <div class="promise">
+                <div class="promise-number">03</div>
+                <div class="promise-content">
+                    <div class="promise-title">Make You Smile</div>
+                    <div class="promise-text">I vow to make you smile every single day, even on the tough days - your smile is my sunshine.</div>
+                </div>
+            </div>
+            
+            <div class="promise">
+                <div class="promise-number">04</div>
+                <div class="promise-content">
+                    <div class="promise-title">Love for You</div>
+                    <div class="promise-text">I promise i'll always love you more than yesterday, ill choose my kiddo over everything and will always treat you like my own kid i'll always understand you, console you, and always heal you. I LOVE YOU BETU <3.</div>
+                </div>
+            </div>
+            
+            <div class="promise">
+                <div class="promise-number">05</div>
+                <div class="promise-content">
+                    <div class="promise-title">Unconditional Love</div>
+                    <div class="promise-text">My love for you has no conditions, no expiry date, and no limits - it's infinite and eternal.</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Love Letter -->
+        <div class="love-letter">
+            <div class="letter-content">
+                My dearest Vaishnavi,<br><br>
+                Every moment with you feels like a beautiful dream I never want to wake up from. 
+                You're not just my wife, you're my best friend, my partner in crime, and my greatest adventure. 
+                Your laughter is my favorite sound, your smile my favorite sight, and your love my greatest treasure.<br><br>
+                On this Propose Day, I want to promise you that I'll spend every day of my life making you as happy as you make me. 
+                You're my purr-fect match, my soulmate, and the love of my life.<br><br>
+                i LOVE YOU MERA BACHA...<3 I LOVE YOU...MORE THAN ANYTHING IN THIS WHOLE UNIVERSE <3 And do not wory a bit because i am always her for you and with you to take care of your sensitive heart and you <3. .
+            </div>
+            <div class="signature">Forever yours,<br>Anish 😽💘</div>
+        </div>
+        
+        <div class="interactive-section">
+            <p class="question">Will you be my forever love, Vaishnavi?</p>
+            
+            <div class="buttons">
+                <button class="btn yes-btn" id="yesBtn">YES! Absolutely! 😻</button>
+                <button class="btn no-btn" id="noBtn">Hmm... let me think 🐱</button>
+            </div>
+            
+            <div class="message" id="message">
+                <p>Yay! You've made me the happiest person in the world! 😻💖</p>
+                <p>I promise to love you, cherish you, and be by your side always.</p>
+                <p>Forever yours, <strong>Anish</strong> ❤️</p>
+                <div style="font-size: 3rem; margin-top: 20px;">😻 🐱 💍 🎉 🥂</div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Made with <span class="heart">❤️</span> by Anish for his beautiful wife Vaishnavi</p>
+            <p>Propose Day 2026 | LOVE THEME</p>
+        </footer>
+    </div>
+
+    <script>
+        // Create falling emojis
+        function createFallingEmojis() {
+            const emojiRain = document.getElementById('emojiRain');
+            const emojis = ['😻', '🐱', '❤️', '💖', '🐾', '🎀', '🌸', '💕', '😽', '🐈'];
+            
+            for (let i = 0; i < 50; i++) {
+                const emoji = document.createElement('div');
+                emoji.className = 'emoji';
+                emoji.innerHTML = emojis[Math.floor(Math.random() * emojis.length)];
+                
+                // Random properties
+                const size = Math.random() * 25 + 15;
+                const left = Math.random() * 100;
+                const duration = Math.random() * 10 + 10;
+                const delay = Math.random() * 5;
+                
+                emoji.style.left = `${left}%`;
+                emoji.style.fontSize = `${size}px`;
+                emoji.style.animationDuration = `${duration}s`;
+                emoji.style.animationDelay = `${delay}s`;
+                
+                emojiRain.appendChild(emoji);
+            }
+        }
+        
+        // Create floating cats
+        function createFloatingCats() {
+            const emojis = ['😻', '🐱', '💖', '🐾', '😽', '💘', '🎀', '🌸'];
+            
+            for (let i = 0; i < 8; i++) {
+                const cat = document.createElement('div');
+                cat.className = 'floating-cat';
+                cat.innerHTML = emojis[Math.floor(Math.random() * emojis.length)];
+                
+                // Random properties
+                const size = Math.random() * 3 + 2;
+                const left = Math.random() * 100;
+                const top = Math.random() * 100;
+                const duration = Math.random() * 30 + 20;
+                const delay = Math.random() * 10;
+                
+                cat.style.fontSize = `${size}rem`;
+                cat.style.left = `${left}%`;
+                cat.style.top = `${top}%`;
+                cat.style.animationDuration = `${duration}s`;
+                cat.style.animationDelay = `${delay}s`;
+                cat.style.opacity = Math.random() * 0.5 + 0.3;
+                
+                document.body.appendChild(cat);
+            }
+        }
+        
+        // Celebration functions
+        function createFirework(x, y) {
+            const celebration = document.getElementById('celebration');
+            const firework = document.createElement('div');
+            firework.className = 'firework';
+            firework.style.left = `${x}px`;
+            firework.style.top = `${y}px`;
+            
+            // Random color
+            const colors = ['#ff6b9d', '#ff3385', '#66ccff', '#ffcc00', '#cc66ff'];
+            firework.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+            firework.style.boxShadow = `0 0 20px ${firework.style.backgroundColor}`;
+            
+            celebration.appendChild(firework);
+            
+            // Remove after animation
+            setTimeout(() => {
+                firework.remove();
+            }, 1000);
+        }
+        
+        function createConfetti() {
+            const celebration = document.getElementById('celebration');
+            const emojis = ['😻', '🐱', '💖', '🎉', '🎊', '💘', '🥳', '💍', '🎀', '🌸'];
+            
+            for (let i = 0; i < 30; i++) {
+                const confetti = document.createElement('div');
+                confetti.className = 'confetti';
+                confetti.innerHTML = emojis[Math.floor(Math.random() * emojis.length)];
+                
+                // Random properties
+                const left = Math.random() * 100;
+                const size = Math.random() * 25 + 15;
+                const duration = Math.random() * 3 + 2;
+                const delay = Math.random() * 2;
+                
+                confetti.style.left = `${left}%`;
+                confetti.style.fontSize = `${size}px`;
+                confetti.style.animationDuration = `${duration}s`;
+                confetti.style.animationDelay = `${delay}s`;
+                
+                celebration.appendChild(confetti);
+                
+                // Remove after animation
+                setTimeout(() => {
+                    confetti.remove();
+                }, (duration + delay) * 1000);
+            }
+        }
+        
+        function startCelebration() {
+            const celebration = document.getElementById('celebration');
+            celebration.style.display = 'block';
+            
+            // Create initial fireworks
+            for (let i = 0; i < 15; i++) {
+                setTimeout(() => {
+                    const x = Math.random() * window.innerWidth;
+                    const y = Math.random() * window.innerHeight;
+                    createFirework(x, y);
+                }, i * 100);
+            }
+            
+            // Create continuous confetti
+            setInterval(createConfetti, 400);
+            
+            // Play celebration sound
+            playCelebrationSound();
+        }
+        
+        function playCelebrationSound() {
+            try {
+                const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+                
+                const playNote = (frequency, duration, startTime) => {
+                    const oscillator = audioContext.createOscillator();
+                    const gainNode = audioContext.createGain();
+                    
+                    oscillator.connect(gainNode);
+                    gainNode.connect(audioContext.destination);
+                    
+                    oscillator.frequency.value = frequency;
+                    oscillator.type = 'sine';
+                    
+                    gainNode.gain.setValueAtTime(0.3, startTime);
+                    gainNode.gain.exponentialRampToValueAtTime(0.01, startTime + duration);
+                    
+                    oscillator.start(startTime);
+                    oscillator.stop(startTime + duration);
+                };
+                
+                const now = audioContext.currentTime;
+                playNote(523.25, 0.5, now);
+                playNote(659.25, 0.5, now + 0.1);
+                playNote(783.99, 0.5, now + 0.2);
+                
+                playNote(587.33, 0.5, now + 0.5);
+                playNote(739.99, 0.5, now + 0.6);
+                playNote(880.00, 0.5, now + 0.7);
+                
+                playNote(659.25, 0.5, now + 1.0);
+                playNote(830.61, 0.5, now + 1.1);
+                playNote(987.77, 0.5, now + 1.2);
+                
+                playNote(523.25, 0.8, now + 1.5);
+                playNote(659.25, 0.8, now + 1.6);
+                playNote(783.99, 0.8, now + 1.7);
+                playNote(1046.50, 0.8, now + 1.8);
+                
+            } catch (e) {
+                console.log("Audio not supported or blocked by browser");
+            }
+        }
+        
+        // Interactive buttons
+        document.addEventListener('DOMContentLoaded', function() {
+            createFallingEmojis();
+            createFloatingCats();
+            
+            const yesBtn = document.getElementById('yesBtn');
+            const noBtn = document.getElementById('noBtn');
+            const message = document.getElementById('message');
+            
+            // Yes button click
+            yesBtn.addEventListener('click', function() {
+                message.style.display = 'block';
+                yesBtn.style.display = 'none';
+                noBtn.style.display = 'none';
+                
+                // Add more emojis for celebration
+                createCelebrationEmojis();
+                
+                // Start celebration
+                startCelebration();
+                
+                // Add romantic elements
+                addRomanticElements();
+            });
+            
+            // No button hover effect (moves away)
+            noBtn.addEventListener('mouseover', function() {
+                const x = Math.random() * (window.innerWidth - noBtn.offsetWidth);
+                const y = Math.random() * (window.innerHeight - noBtn.offsetHeight);
+                
+                noBtn.style.position = 'absolute';
+                noBtn.style.left = `${x}px`;
+                noBtn.style.top = `${y}px`;
+                
+                // Add shake animation
+                noBtn.style.animation = 'shake 0.5s ease';
+                setTimeout(() => {
+                    noBtn.style.animation = '';
+                }, 500);
+            });
+            
+            // No button click
+            noBtn.addEventListener('click', function() {
+                // When clicked, it changes to a yes
+                noBtn.innerHTML = "Just kidding! YES! 😻";
+                noBtn.style.backgroundColor = '#ff6b9d';
+                noBtn.style.animation = 'heartbeat 1s 3';
+                
+                // After a delay, show the message
+                setTimeout(() => {
+                    message.style.display = 'block';
+                    yesBtn.style.display = 'none';
+                    noBtn.style.display = 'none';
+                    createCelebrationEmojis();
+                    startCelebration();
+                    addRomanticElements();
+                }, 1500);
+            });
+            
+            // Make gift cards interactive
+            const gifts = document.querySelectorAll('.gift');
+            gifts.forEach(gift => {
+                gift.addEventListener('click', function() {
+                    this.style.animation = 'heartbeat 0.5s';
+                    setTimeout(() => {
+                        this.style.animation = '';
+                    }, 500);
+                });
+            });
+            
+            // Make promise cards interactive
+            const promises = document.querySelectorAll('.promise');
+            promises.forEach(promise => {
+                promise.addEventListener('click', function() {
+                    const promiseNumber = this.querySelector('.promise-number');
+                    promiseNumber.style.transform = 'scale(1.5)';
+                    promiseNumber.style.color = '#ff6b9d';
+                    
+                    setTimeout(() => {
+                        promiseNumber.style.transform = 'scale(1)';
+                        promiseNumber.style.color = '#66ccff';
+                    }, 300);
+                });
+            });
+        });
+        
+        // Create celebration emojis
+        function createCelebrationEmojis() {
+            const container = document.querySelector('.interactive-section');
+            const emojis = ['🎉', '🥂', '💍', '🎊', '😻', '💖', '❤️', '🎈', '💐', '✨'];
+            
+            for (let i = 0; i < 20; i++) {
+                const emoji = document.createElement('div');
+                emoji.className = 'emoji';
+                emoji.innerHTML = emojis[Math.floor(Math.random() * emojis.length)];
+                emoji.style.position = 'absolute';
+                emoji.style.zIndex = '10';
+                
+                // Random properties
+                const size = Math.random() * 30 + 20;
+                const left = Math.random() * 100;
+                const duration = Math.random() * 2 + 1;
+                const delay = Math.random() * 0.5;
+                
+                emoji.style.left = `${left}%`;
+                emoji.style.top = '70%';
+                emoji.style.fontSize = `${size}px`;
+                emoji.style.animation = `fall ${duration}s linear ${delay}s`;
+                
+                container.appendChild(emoji);
+                
+                // Remove emoji after animation
+                setTimeout(() => {
+                    emoji.remove();
+                }, (duration + delay) * 1000);
+            }
+        }
+        
+        function addRomanticElements() {
+            // Add more floating hearts
+            for (let i = 0; i < 5; i++) {
+                const heart = document.createElement('div');
+                heart.className = 'floating-cat';
+                heart.innerHTML = '💖';
+                heart.style.fontSize = '3rem';
+                heart.style.left = `${Math.random() * 100}%`;
+                heart.style.top = `${Math.random() * 100}%`;
+                heart.style.animationDuration = '15s';
+                heart.style.animationDelay = `${Math.random() * 5}s`;
+                heart.style.opacity = '0.8';
+                document.body.appendChild(heart);
+            }
+            
+            // Create a romantic message
+            const message = document.createElement('div');
+            message.innerHTML = 'I LOVE YOU VAISHNAVI! 😻💘';
+            message.style.position = 'fixed';
+            message.style.top = '50%';
+            message.style.left = '50%';
+            message.style.transform = 'translate(-50%, -50%)';
+            message.style.fontSize = '3rem';
+            message.style.color = '#ff6b9d';
+            message.style.fontFamily = "'Comic Neue', cursive";
+            message.style.textShadow = '3px 3px 0px white';
+            message.style.zIndex = '1001';
+            message.style.padding = '20px';
+            message.style.backgroundColor = 'rgba(255, 255, 255, 0.9)';
+            message.style.borderRadius = '20px';
+            message.style.boxShadow = '0 20px 50px rgba(255, 107, 157, 0.5)';
+            message.style.animation = 'bounceIn 1s, heartbeat 2s infinite';
+            document.body.appendChild(message);
+            
+            // Remove message after 5 seconds
+            setTimeout(() => {
+                message.style.transition = 'all 1s';
+                message.style.opacity = '0';
+                setTimeout(() => {
+                    message.remove();
+                }, 1000);
+            }, 5000);
+        }
+    </script>
+</body>
+</html>
